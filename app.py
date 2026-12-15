@@ -679,7 +679,6 @@ with gr.Blocks() as demo:
                 fn=chatbot_reply,
                 chatbot=gr.Chatbot(label="🛡️ AI Security Chatbot", height=400, buttons=["copy"], avatar_images=(None, "https://img.icons8.com/?size=100&id=ErmeMIUGMycn&format=png&color=000000")), # Ensure type is inferred or set if needed
                 textbox=gr.Textbox(placeholder="Ask about the tool, Ask about threats, firewalls, results, models, usage..., terms...", container=False, scale=7),
-                theme="soft",
                 # Removed explicit type="messages" as Chatbot defines its structure
                 # examples = ["Explain Threat Level", "What is MITRE?", "Why did PDF fail?", "How does it work?"] # Add examples if desired
             )
