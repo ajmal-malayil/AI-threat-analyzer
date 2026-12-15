@@ -232,7 +232,7 @@ def safe_generate_content(model=None, prompt="", max_retries=3):
         try:
             # Reconfigure model each time with current key
             genai.configure(api_key=current_api_key)
-            model = genai.GenerativeModel("models/gemini-1.5-flash-latest")
+            model = genai.GenerativeModel("models/gemini-3.8-flash")
 
             generation_config = genai.GenerationConfig(
                 response_mime_type="text/plain",
@@ -349,8 +349,8 @@ def analyze_multiple_files(files, selected_model, progress=gr.Progress(track_tqd
         }
     try:
         # Configure with the current key, safe_generate_content will handle rotation
-        genai.configure(api_key=API_KEYS[current_key_index]); model = genai.GenerativeModel("models/gemini-1.5-flash-latest")
-        print(f"Using Gemini model: 'gemini-1.5-flash-latest' with initial API key index {current_key_index}")
+        genai.configure(api_key=API_KEYS[current_key_index]); model = genai.GenerativeModel("models/gemini-3.8-flash")
+        print(f"Using Gemini model: 'models/gemini-3.8-flash' with initial API key index {current_key_index}")
     except Exception as e:
         msg = f"🚨 Failed to initialize AI Model: {html.escape(str(e))}"
         return {
