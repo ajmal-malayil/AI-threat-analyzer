@@ -634,7 +634,7 @@ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; 
 """
 
 # Define components within Blocks context BEFORE using them in handlers
-with gr.Blocks(css=css, theme=gr.themes.Soft()) as demo:
+with gr.Blocks() as demo:
     with gr.Row(elem_id="top-bar"):
         gr.HTML("""
         <div id="top-bar-content">
@@ -733,4 +733,4 @@ if __name__ == "__main__":
     # For simplicity, cleanup_old_reports() is called by clear_outputs().
 
     print("Starting Gradio server...")
-    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 10000))) # share=True for public link (use with caution)
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 10000)), css=css, theme=gr.themes.Soft()) # share=True for public link (use with caution)
