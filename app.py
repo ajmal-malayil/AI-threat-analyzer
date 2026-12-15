@@ -733,4 +733,4 @@ if __name__ == "__main__":
     # For simplicity, cleanup_old_reports() is called by clear_outputs().
 
     print("Starting Gradio server...")
-    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 10000)) # share=True for public link (use with caution)
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 10000))) # share=True for public link (use with caution)
